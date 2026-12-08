@@ -1,6 +1,6 @@
 {
   "name": "@nexcinema/common",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Core shared components for NexCinema microservices ecosystem",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -10,6 +10,9 @@
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
     "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\""
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "devDependencies": {
     "@nexcinema/core": "^1.0.5",
